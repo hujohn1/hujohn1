@@ -4,7 +4,6 @@ You can often find me writing C++ or Python.\
 In a past life, I dabbled in PHP, Mongo, JS, Electron, and Vue. 
 
 ## Fun Facts
-* No 1 Xilinx fan!
 * 🇨🇦
 * Quadrilingual
 
